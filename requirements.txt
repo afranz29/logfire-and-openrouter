@@ -1,0 +1,4 @@
+pydantic-ai>=2.0.0
+logfire
+openai
+python-dotenv
